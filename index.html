@@ -1169,6 +1169,14 @@
     .form-status.ok { color: #1a6b45; }
     .form-status.err { color: #C2185B; }
     .form-btn:disabled { opacity: 0.6; cursor: wait; }
+
+    .form-success { display: none; text-align: center; padding: 36px 8px; }
+    .contact-form.sent > *:not(.form-success) { display: none !important; }
+    .contact-form.sent .form-success { display: block; }
+    .fs-check { width: 64px; height: 64px; border-radius: 50%; background: #74C69D; color: #fff; font-size: 2rem; line-height: 64px; margin: 0 auto 20px; }
+    .fs-title { font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--purple); margin-bottom: 10px; }
+    .fs-text { font-family: 'DM Sans', sans-serif; font-size: 1rem; color: var(--ink-soft); line-height: 1.7; margin-bottom: 24px; }
+    .fs-again { background: none; border: none; font-family: 'DM Sans', sans-serif; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: underline; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -1417,6 +1425,12 @@
         <input type="hidden" name="language" id="formLang" value="es" />
         <button class="form-btn" type="submit" id="formBtn"><span class="es">Enviar mensaje ↗</span><span class="de">Nachricht senden ↗</span></button>
         <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+          <div class="fs-check">✓</div>
+          <p class="fs-title"><span class="es">¡Gracias!</span><span class="de">Danke!</span></p>
+          <p class="fs-text"><span class="es">Tu mensaje llegó. Te respondo pronto.</span><span class="de">Deine Nachricht ist angekommen. Ich melde mich bald.</span></p>
+          <button type="button" class="fs-again" id="formAgain"><span class="es">Enviar otro mensaje</span><span class="de">Weitere Nachricht senden</span></button>
+        </div>
       </form>
     </div>
   </section>
@@ -1545,13 +1559,15 @@
         de: { ok: 'Danke! Deine Nachricht ist angekommen. Ich melde mich bald.', err: 'Senden fehlgeschlagen. Bitte versuche es erneut oder schreibe an hola@mariasandoval.de.' }
       };
       function lang() { return document.body.classList.contains('lang-de') ? 'de' : 'es'; }
+      var again = document.getElementById('formAgain');
+      if (again) again.addEventListener('click', function () { form.classList.remove('sent'); status.textContent = ''; });
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         btn.disabled = true;
         status.className = 'form-status'; status.textContent = '';
         fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
           .then(function (r) {
-            if (r.ok) { form.reset(); status.className = 'form-status ok'; status.textContent = T[lang()].ok; }
+            if (r.ok) { form.reset(); form.classList.add('sent'); form.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
             else { throw new Error('bad response'); }
           })
           .catch(function () { status.className = 'form-status err'; status.textContent = T[lang()].err; })
