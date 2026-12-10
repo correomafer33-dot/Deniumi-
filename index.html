@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="description" content="Maria Sandoval — Especialista en Neuromarketing, Branding y Product Marketing en Freiburg, Alemania. Transformo ideas en identidades digitales memorables. Spezialistin für Neuromarketing, Branding und Produktstrategie in Freiburg im Breisgau." />
-  <meta name="keywords" content="neuromarketing, branding, product marketing, go-to-market, identidad corporativa, marketing digital, Freiburg, Alemania, Germany, brand strategy, Markenberatung, Produktmarketing" />
+  <meta name="description" content="Maria Sandoval — Brand &amp; Product Marketing para startups y empresas en crecimiento. Estrategia de marca, posicionamiento y psicología del consumidor desde Freiburg. Markenstrategie, Produktmarketing und Konsumentenpsychologie für Start-ups und wachsende Unternehmen." />
+  <meta name="keywords" content="brand &amp; product marketing, estrategia de marca, posicionamiento, propuesta de valor, go-to-market, psicología del consumidor, startups, empresas en crecimiento, Freiburg, Alemania, Markenstrategie, Produktmarketing, Positionierung, Konsumentenpsychologie, Start-ups" />
   <meta name="author" content="Maria Sandoval" />
   <meta name="robots" content="index, follow" />
   <meta property="og:title" content="Maria Sandoval — Neuromarketing & Branding" />
-  <meta property="og:description" content="Transformo ideas en identidades digitales memorables. Neuromarketing, Branding y Product Marketing desde Freiburg." />
+  <meta property="og:description" content="Marcas con dirección. Productos con propósito. Brand &amp; Product Marketing para startups y empresas en crecimiento, desde Freiburg." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.mariasandoval.de" />
   <meta name="geo.region" content="DE-BW" />
@@ -307,7 +307,7 @@
     .hero-desc strong { color: var(--purple); font-weight: 500; }
 
     .hero-actions {
-      display: flex; align-items: center; gap: 20px;
+      display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
       opacity: 0; animation: popIn 0.7s 0.95s forwards;
     }
 
@@ -953,7 +953,7 @@
 
     .contact-desc {
       font-size: 0.92rem; color: var(--muted);
-      line-height: 1.9; margin-bottom: 40px; max-width: 380px;
+      line-height: 1.9; margin-bottom: 40px; max-width: 440px;
     }
 
     .contact-info { display: flex; flex-direction: column; gap: 14px; }
@@ -1123,6 +1123,99 @@
       .nav-links { display: flex; }
     }
 
+    /* ═══ HERO · NUEVO POSICIONAMIENTO ═══ */
+    .hero-headline {
+      font-family: 'DM Serif Display', serif; font-weight: 400;
+      font-size: clamp(2.5rem, 4.6vw, 4.7rem);
+      line-height: 1.04; letter-spacing: -0.025em;
+      color: var(--ink); margin-bottom: 28px;
+      opacity: 0; animation: popIn 0.7s 0.4s forwards;
+    }
+    .hero-headline .hh-1 { display: block; }
+    .hero-headline .hh-2 {
+      display: inline-block; position: relative; color: var(--purple);
+    }
+    .hero-headline .hh-2::after {
+      content: '';
+      position: absolute; bottom: -6px; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--magenta), var(--sun), var(--navy-light));
+      border-radius: 2px;
+    }
+    .hero-sub {
+      font-family: 'DM Sans', sans-serif; font-size: 0.74rem; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase; line-height: 1.8;
+      color: var(--magenta); max-width: 540px; margin-bottom: 22px;
+      opacity: 0; animation: popIn 0.7s 0.6s forwards;
+    }
+    .hero-desc.wide { max-width: 540px; margin-bottom: 20px; font-size: 1rem; }
+    .hero-desc2 {
+      font-family: 'DM Serif Display', serif; font-style: italic;
+      font-size: 1.15rem; line-height: 1.6; color: var(--purple);
+      max-width: 540px; margin-bottom: 44px;
+      opacity: 0; animation: popIn 0.7s 0.85s forwards;
+    }
+    .services-intro { max-width: 520px; }
+
+    /* ═══ SOBRE MÍ ═══ */
+    .abt { padding: 110px 64px; background: var(--white); position: relative; overflow: hidden; }
+    .abt-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 5fr 7fr; gap: 72px; align-items: start;
+    }
+    .abt-title {
+      font-family: 'DM Serif Display', serif; font-weight: 400;
+      font-size: clamp(2.4rem, 4vw, 3.6rem); line-height: 1.05;
+      letter-spacing: -0.02em; color: var(--ink);
+    }
+    .abt-title em { font-style: italic; color: var(--purple); }
+    .abt-tagline {
+      margin-top: 28px; font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--muted); line-height: 2.1;
+    }
+    .abt-text p { font-size: 1rem; line-height: 1.9; color: var(--ink-soft); margin-bottom: 20px; max-width: 640px; }
+    @media (max-width: 900px) {
+      .abt { padding: 80px 24px; }
+      .abt-inner { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    /* ═══ SERVICIOS · NUEVO FORMATO ═══ */
+    .srv-lead {
+      font-family: 'DM Serif Display', serif; font-style: italic;
+      font-size: 1.05rem; line-height: 1.45; color: var(--purple); margin-bottom: 14px;
+    }
+    .srv-list-title {
+      margin-top: 20px; margin-bottom: 8px;
+      font-family: 'DM Sans', sans-serif; font-size: 0.62rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted);
+    }
+    .srv-list { list-style: none; }
+    .srv-list li {
+      position: relative; padding-left: 18px; margin-bottom: 4px;
+      font-size: 0.82rem; line-height: 1.7; color: var(--ink-soft);
+    }
+    .srv-list li::before {
+      content: ''; position: absolute; left: 0; top: 0.65em;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--purple);
+    }
+    .service-card:nth-child(1) .srv-list li::before { background: var(--sun-deep); }
+    .service-card:nth-child(2) .srv-list li::before { background: var(--magenta); }
+    .service-card:nth-child(3) .srv-list li::before { background: var(--navy); }
+    .service-card:nth-child(4) .srv-list li::before { background: var(--gold); }
+    .services-note {
+      position: relative; z-index: 2; margin-top: 36px; max-width: 760px;
+      font-size: 0.88rem; line-height: 1.8; color: rgba(250,250,250,0.8);
+    }
+    .services-note strong { color: var(--sun); font-weight: 500; }
+
+    /* ═══ PROCESO Y CONTACTO · AJUSTES ═══ */
+    .step-result { margin-top: 12px; font-size: 0.8rem; line-height: 1.7; color: var(--ink-soft); }
+    .step-result strong { font-weight: 700; color: var(--purple); }
+    .contact-sub {
+      font-family: 'DM Serif Display', serif; font-style: italic;
+      font-size: 1.3rem; line-height: 1.4; color: var(--purple); margin: -4px 0 18px;
+    }
+
     /* ═══ LANGUAGE SWITCHER ═══ */
     .lang-switcher {
       display: flex; align-items: center; gap: 4px;
@@ -1174,7 +1267,7 @@
     .contact-form.sent > *:not(.form-success) { display: none !important; }
     .contact-form.sent .form-success { display: block; }
     .fs-check { width: 64px; height: 64px; border-radius: 50%; background: #74C69D; color: #fff; font-size: 2rem; line-height: 64px; margin: 0 auto 20px; }
-    .fs-title { font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--purple); margin-bottom: 10px; }
+    .fs-title { font-family: 'DM Serif Display', serif; font-size: 1.7rem; color: var(--purple); margin-bottom: 10px; }
     .fs-text { font-family: 'DM Sans', sans-serif; font-size: 1rem; color: var(--ink-soft); line-height: 1.7; margin-bottom: 24px; }
     .fs-again { background: none; border: none; font-family: 'DM Sans', sans-serif; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: underline; cursor: pointer; }
   </style>
@@ -1189,6 +1282,7 @@
     <a href="#" class="nav-logo">M<span>S</span></a>
     <div style="display:flex;align-items:center;gap:32px;">
       <ul class="nav-links">
+        <li><a href="#sobre-mi" onclick="document.getElementById('sobre-mi').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Sobre mí</span><span class="de">Über mich</span></a></li>
         <li><a href="#servicios" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Servicios</span><span class="de">Leistungen</span></a></li>
         <li><a href="#contacto" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Contacto</span><span class="de">Kontakt</span></a></li>
       </ul>
@@ -1225,15 +1319,20 @@
     </svg>
 
     <div class="hero-left">
-      <h1 class="hero-name">Maria</h1>
-      <h1 class="hero-name-color">Sandoval.</h1>
-      <p class="hero-desc">
-        <span class="es">Construyo marcas con <strong>alma y estrategia</strong>, combinando psicología del consumidor, creatividad y sensibilidad estética para transformar ideas en identidades digitales memorables.</span>
-        <span class="de">Ich baue Marken mit <strong>Seele und Strategie</strong> ,durch die Verbindung von Käuferpsychologie, Kreativität und ästhetischem Gespür, um Ideen in unvergessliche digitale Identitäten zu verwandeln.</span>
+      <div class="hero-tag"><span class="tag-pill purple">Maria Sandoval</span></div>
+      <h1 class="hero-headline">
+        <span class="es"><span class="hh hh-1">Marcas con dirección.</span><span class="hh hh-2">Productos con propósito.</span></span>
+        <span class="de"><span class="hh hh-1">Marken mit klarer Richtung.</span><span class="hh hh-2">Produkte mit Mehrwert.</span></span>
+      </h1>
+      <p class="hero-sub"><span class="es">Brand &amp; Product Marketing para startups y empresas en crecimiento.</span><span class="de">Brand &amp; Product Marketing für Start-ups und wachsende Unternehmen.</span></p>
+      <p class="hero-desc wide">
+        <span class="es">Combino estrategia de marca, marketing de producto y psicología del consumidor para ayudar a las empresas a definir su posicionamiento, comunicar mejor su propuesta de valor y conectar con las personas adecuadas.</span>
+        <span class="de">Ich verbinde Markenstrategie, Produktmarketing und Konsumentenpsychologie, um Unternehmen dabei zu unterstützen, ihre Positionierung zu schärfen, ihren Mehrwert klar zu kommunizieren und die richtigen Menschen zu erreichen.</span>
       </p>
+      <p class="hero-desc2"><span class="es">De la estrategia a la comunicación: transformo ideas complejas en marcas claras, relevantes y reconocibles.</span><span class="de">Von der Strategie bis zur Kommunikation: Ich mache aus komplexen Ideen klare, relevante und wiedererkennbare Marken.</span></p>
       <div class="hero-actions">
-        <a href="#contacto" class="btn-sun" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Hablemos</span><span class="de">Lass uns reden</span></a>
-        <a href="#servicios" class="btn-outline" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Ver servicios</span><span class="de">Leistungen ansehen</span></a>
+        <a href="#contacto" class="btn-sun" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Hablemos de tu proyecto</span><span class="de">Über dein Projekt sprechen</span></a>
+        <a href="#servicios" class="btn-outline" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Descubre mis servicios</span><span class="de">Leistungen entdecken</span></a>
       </div>
     </div>
 
@@ -1261,22 +1360,22 @@
   <!-- TICKER + STATS -->
   <div class="ticker-wrap">
     <div class="ticker-track">
-      <span class="tk es">Neuromarketing <span class="tk-dot" style="color:var(--sun)">◆</span></span>
-      <span class="tk es">Branding &amp; Identidad <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
-      <span class="tk es">Go-to-Market <span class="tk-dot" style="color:var(--navy)">◆</span></span>
-      <span class="tk es">Product Marketing <span class="tk-dot" style="color:var(--purple)">◆</span></span>
-      <span class="tk es">Corporate Design <span class="tk-dot" style="color:var(--gold)">◆</span></span>
-      <span class="tk es">Psicología del consumidor <span class="tk-dot" style="color:var(--sun)">◆</span></span>
-      <span class="tk es">Content Strategy <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
-      <span class="tk es">Markenpositionierung <span class="tk-dot" style="color:var(--navy)">◆</span></span>
-      <span class="tk de">Neuromarketing <span class="tk-dot" style="color:var(--sun)">◆</span></span>
-      <span class="tk de">Branding &amp; Identität <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
-      <span class="tk de">Go-to-Market <span class="tk-dot" style="color:var(--navy)">◆</span></span>
-      <span class="tk de">Product Marketing <span class="tk-dot" style="color:var(--purple)">◆</span></span>
-      <span class="tk de">Corporate Design <span class="tk-dot" style="color:var(--gold)">◆</span></span>
-      <span class="tk de">Käuferpsychologie <span class="tk-dot" style="color:var(--sun)">◆</span></span>
-      <span class="tk de">Content-Strategie <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
-      <span class="tk de">Markenpositionierung <span class="tk-dot" style="color:var(--navy)">◆</span></span>
+      <span class="tk es">Brand Strategy <span class="tk-dot" style="color:var(--sun)">◆</span></span>
+      <span class="tk es">Positioning <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
+      <span class="tk es">Product Marketing <span class="tk-dot" style="color:var(--navy)">◆</span></span>
+      <span class="tk es">Go-to-Market <span class="tk-dot" style="color:var(--purple)">◆</span></span>
+      <span class="tk es">Psicología del consumidor <span class="tk-dot" style="color:var(--gold)">◆</span></span>
+      <span class="tk es">Propuesta de valor <span class="tk-dot" style="color:var(--sun)">◆</span></span>
+      <span class="tk es">Mensajes clave <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
+      <span class="tk es">Startups &amp; empresas en crecimiento <span class="tk-dot" style="color:var(--navy)">◆</span></span>
+      <span class="tk de">Brand Strategy <span class="tk-dot" style="color:var(--sun)">◆</span></span>
+      <span class="tk de">Positionierung <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
+      <span class="tk de">Product Marketing <span class="tk-dot" style="color:var(--navy)">◆</span></span>
+      <span class="tk de">Go-to-Market <span class="tk-dot" style="color:var(--purple)">◆</span></span>
+      <span class="tk de">Konsumentenpsychologie <span class="tk-dot" style="color:var(--gold)">◆</span></span>
+      <span class="tk de">Wertversprechen <span class="tk-dot" style="color:var(--sun)">◆</span></span>
+      <span class="tk de">Kernbotschaften <span class="tk-dot" style="color:var(--magenta)">◆</span></span>
+      <span class="tk de">Start-ups &amp; wachsende Unternehmen <span class="tk-dot" style="color:var(--navy)">◆</span></span>
     </div>
   </div>
 
@@ -1291,6 +1390,34 @@
       </div>
     </div>
   </div>
+
+  <!-- ABOUT -->
+  <section class="abt" id="sobre-mi">
+    <div class="abt-inner">
+      <div class="reveal">
+        <div class="section-label">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" fill="#C2185B"/><circle cx="8" cy="8" r="6.5" stroke="#C2185B" stroke-width="0.8" opacity="0.4"/></svg>
+          <span class="sl-text"><span class="es">Sobre mí</span><span class="de">Über mich</span></span>
+        </div>
+        <h2 class="abt-title"><span class="es">Hola, soy <em>Maria</em></span><span class="de">Hallo, ich bin <em>Maria</em></span></h2>
+        <p class="abt-tagline">Strategic thinking.<br>Human understanding.<br>Creative execution.</p>
+      </div>
+      <div class="abt-text reveal d1">
+        <div class="es">
+          <p>Nací en Caracas y desde 2012 vivo en Freiburg, entre dos idiomas y dos culturas. Estudié Hispanística y Germanística y aprendí cuánto cambia el sentido de un mensaje según quién lo lee.</p>
+          <p>Mi interés por el marketing empezó en una revista. Escribiendo, editando y presentando contenidos, me di cuenta de lo que implica captar la atención de un lector: sesgos cognitivos, diseño y comunicación. En ese momento todavía no sabía ponerle nombre a lo que hoy estudio y aplico: por qué las personas deciden lo que deciden.</p>
+          <p>Me formé como Online Marketing Manager y llevo más de cuatro años en marketing de tecnología médica, donde trabajo posicionamiento, marca y comunicación de producto y traduzco contenido científico complejo en mensajes claros. Mi forma de entender las decisiones se apoya en la psicología del consumidor y la ciencia del comportamiento, con lecturas de Phil Barden y Daniel Kahneman, y sigo ampliándola.</p>
+          <p>Con mi consultoría llevo esa experiencia a startups y empresas en crecimiento que quieren definir su posicionamiento y comunicar su valor con claridad. No ofrezco “todo el marketing”: me especializo en la intersección entre marca, producto, mercado y comportamiento humano.</p>
+        </div>
+        <div class="de">
+          <p>Ich wurde in Caracas geboren und lebe seit 2012 in Freiburg, zwischen zwei Sprachen und Kulturen. Ich habe Hispanistik und Germanistik studiert und gelernt, wie stark sich der Sinn einer Botschaft verändert, je nachdem, wer sie liest.</p>
+          <p>Mein Interesse am Marketing begann bei einer Zeitschrift. Beim Schreiben, Redigieren und Aufbereiten von Inhalten wurde mir bewusst, was es bedeutet, die Aufmerksamkeit von Leserinnen und Lesern zu gewinnen: kognitive Verzerrungen, Design und Kommunikation. Damals konnte ich noch nicht benennen, was ich heute studiere und anwende: warum Menschen so entscheiden, wie sie entscheiden.</p>
+          <p>Ich habe mich zur Online Marketing Managerin weitergebildet und arbeite seit über vier Jahren im Marketing für Medizintechnik. Dort beschäftige ich mich mit Positionierung, Marke und Produktkommunikation und übersetze komplexe wissenschaftliche Inhalte in klare Botschaften. Mein Verständnis von Entscheidungen stützt sich auf Konsumentenpsychologie und Verhaltenswissenschaft, mit Lektüre von Phil Barden und Daniel Kahneman, und ich vertiefe es weiter.</p>
+          <p>Mit meiner Beratung bringe ich diese Erfahrung zu Start-ups und wachsenden Unternehmen, die ihre Positionierung schärfen und ihren Mehrwert klar kommunizieren wollen. Ich biete nicht „das ganze Marketing“ an, sondern arbeite an der Schnittstelle von Marke, Produkt, Markt und menschlichem Verhalten.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- SERVICES -->
   <section class="services" id="servicios">
@@ -1311,34 +1438,51 @@
         </div>
         <h2 class="services-title"><span class="es">Lo que puedo<br>hacer por <em>ti</em></span><span class="de">Was ich für<br><em>dich</em> tun kann</span></h2>
       </div>
-      <p class="services-intro reveal d1"><span class="es">Cada proyecto lo abordo desde un lugar auténtico. No entrego solo estrategia, entrego claridad, energía y una dirección que se siente verdadera.</span><span class="de">Jedes Projekt gehe ich von einem authentischen Ort aus an. Ich liefere nicht nur Strategie, ich liefere Klarheit, Energie und eine Richtung, die sich wahr anfühlt.</span></p>
+      <p class="services-intro reveal d1"><span class="es">Cada etapa de crecimiento plantea nuevos retos: encontrar un lugar en el mercado, explicar el valor de un producto o construir una marca coherente.<br><br>Te ayudo a convertir esos retos en decisiones estratégicas y acciones de marketing claras.</span><span class="de">Jede Wachstumsphase bringt neue Herausforderungen mit sich: die richtige Marktposition finden, den Produktnutzen vermitteln oder eine konsistente Marke aufbauen.<br><br>Ich unterstütze dich dabei, diese Herausforderungen in klare strategische Entscheidungen und konkrete Marketingmaßnahmen zu übersetzen.</span></p>
     </div>
     <div class="services-grid">
       <div class="service-card reveal">
         <div class="srv-num">01 —</div>
-        <h3 class="srv-name">Neuromarketing</h3>
-        <p class="srv-desc"><span class="es">Aplico ciencia del comportamiento y psicología del consumidor para crear mensajes que activan decisiones de compra de forma auténtica y ética.</span><span class="de">Ich wende Verhaltenswissenschaft und Käuferpsychologie an, um Botschaften zu entwickeln, die Kaufentscheidungen authentisch und ethisch aktivieren.</span></p>
-        <span class="srv-tag">Consumer Psychology</span>
+        <h3 class="srv-name">Brand Strategy &amp; Positioning</h3>
+        <p class="srv-lead"><span class="es">Define qué representa tu marca y por qué deberían elegirla.</span><span class="de">Entwickle eine Marke mit einer klaren Positionierung und einem unverwechselbaren Profil.</span></p>
+        <p class="srv-desc"><span class="es">Desarrollo una base estratégica que permite diferenciar tu marca, comunicar su valor y mantener una identidad coherente a medida que crece.</span><span class="de">Ich unterstütze dich dabei, deine Marke strategisch auszurichten, ihren Mehrwert herauszuarbeiten und eine konsistente Identität aufzubauen.</span></p>
+        <p class="srv-list-title"><span class="es">Qué podemos trabajar</span><span class="de">Mögliche Leistungen</span></p>
+        <ul class="srv-list es"><li>Análisis de marca y mercado.</li><li>Público objetivo y necesidades del cliente.</li><li>Posicionamiento y propuesta de valor.</li><li>Diferenciación y mensajes clave.</li><li>Identidad verbal y dirección creativa.</li></ul>
+        <ul class="srv-list de"><li>Marken- und Wettbewerbsanalyse.</li><li>Zielgruppen und Kundenbedürfnisse.</li><li>Positionierung und Wertversprechen.</li><li>Differenzierung und Kernbotschaften.</li><li>Markenstimme und kreative Ausrichtung.</li></ul>
+        <span class="srv-tag">Positioning</span>
       </div>
       <div class="service-card reveal d1">
         <div class="srv-num">02 —</div>
-        <h3 class="srv-name"><span class="es">Branding & Identidad</span><span class="de">Branding & Identität</span></h3>
-        <p class="srv-desc"><span class="es">Nombre, identidad visual, tono de voz y posicionamiento. Construyo tu marca para que sea clara, reconocible y consistente en cada punto de contacto.</span><span class="de">Name, visuelle Identität, Tonalität und Positionierung. Ich baue deine Marke so auf, dass sie an jedem Touchpoint klar, erkennbar und konsistent ist.</span></p>
-        <span class="srv-tag">Brand Identity</span>
+        <h3 class="srv-name">Product Marketing</h3>
+        <p class="srv-lead"><span class="es">Haz que tus clientes comprendan el verdadero valor de tu producto.</span><span class="de">Mache den Mehrwert deines Produkts für deine Kunden verständlich.</span></p>
+        <p class="srv-desc"><span class="es">Traduzco características, funcionalidades y conocimientos técnicos en beneficios relevantes para el cliente. Definimos cómo presentar el producto, a quién dirigirnos y qué mensajes comunicar.</span><span class="de">Ich übersetze Funktionen, technische Eigenschaften und komplexe Informationen in relevante Kundenvorteile. Gemeinsam definieren wir, wie dein Produkt positioniert und kommuniziert werden soll.</span></p>
+        <p class="srv-list-title"><span class="es">Qué podemos trabajar</span><span class="de">Mögliche Leistungen</span></p>
+        <ul class="srv-list es"><li>Propuesta de valor del producto.</li><li>Segmentación y perfiles de cliente.</li><li>Posicionamiento frente a alternativas.</li><li>Mensajes clave y argumentos de venta.</li><li>Comunicación de producto para web y materiales comerciales.</li></ul>
+        <ul class="srv-list de"><li>Produktwertversprechen.</li><li>Zielgruppen und Kundensegmente.</li><li>Positionierung im Wettbewerbsumfeld.</li><li>Kernbotschaften und Verkaufsargumente.</li><li>Produktkommunikation für Website und Vertriebsmaterialien.</li></ul>
+        <span class="srv-tag">Product Value</span>
       </div>
       <div class="service-card reveal d2">
         <div class="srv-num">03 —</div>
-        <h3 class="srv-name">Product Marketing</h3>
-        <p class="srv-desc"><span class="es">Estrategia de posicionamiento y mensajes clave para que tu producto resuene con el mercado correcto desde el primer momento.</span><span class="de">Positionierungsstrategie und Kernbotschaften, damit dein Produkt vom ersten Moment an beim richtigen Markt ankommt.</span></p>
-        <span class="srv-tag">Positioning</span>
+        <h3 class="srv-name">Go-to-Market Strategy</h3>
+        <p class="srv-lead"><span class="es">Lleva tu producto al mercado con una estrategia clara.</span><span class="de">Bringe dein Produkt mit einer klaren Strategie auf den Markt.</span></p>
+        <p class="srv-desc"><span class="es">Una buena solución necesita una estrategia de lanzamiento que conecte el producto con el mercado adecuado. Te ayudo a definir prioridades, canales y mensajes para presentar tu oferta de forma coherente.</span><span class="de">Ein gutes Produkt braucht eine durchdachte Markteintrittsstrategie. Ich unterstütze dich dabei, Zielgruppen, Prioritäten, Kommunikationskanäle und Botschaften für einen strukturierten Launch festzulegen.</span></p>
+        <p class="srv-list-title"><span class="es">Qué podemos trabajar</span><span class="de">Mögliche Leistungen</span></p>
+        <ul class="srv-list es"><li>Análisis de mercado y oportunidades.</li><li>Segmentación y público prioritario.</li><li>Mensajes y narrativa de lanzamiento.</li><li>Selección de canales de comunicación.</li><li>Plan de acciones y métricas de seguimiento.</li></ul>
+        <ul class="srv-list de"><li>Markt- und Chancenanalyse.</li><li>Zielgruppensegmentierung.</li><li>Launch-Botschaften und Storyline.</li><li>Auswahl geeigneter Kommunikationskanäle.</li><li>Maßnahmenplan und Erfolgskriterien.</li></ul>
+        <span class="srv-tag">Launch Strategy</span>
       </div>
       <div class="service-card reveal d3">
         <div class="srv-num">04 —</div>
-        <h3 class="srv-name">Go-to-Market</h3>
-        <p class="srv-desc"><span class="es">Planifico tu lanzamiento con precisión estratégica: segmentación, canales, timing y narrativa para captar la atención que mereces.</span><span class="de">Ich plane deinen Launch mit strategischer Präzision: Segmentierung, Kanäle, Timing und Narrative, um die Aufmerksamkeit zu gewinnen, die du verdienst.</span></p>
-        <span class="srv-tag">Launch Strategy</span>
+        <h3 class="srv-name">Consumer Psychology &amp; Marketing</h3>
+        <p class="srv-lead"><span class="es">Comprende qué influye en las decisiones de tus clientes.</span><span class="de">Verstehe, was die Entscheidungen deiner Kunden beeinflusst.</span></p>
+        <p class="srv-desc"><span class="es">Aplico principios de psicología del consumidor y ciencia del comportamiento para comprender necesidades, motivaciones y barreras de compra. Estos conocimientos ayudan a desarrollar mensajes y experiencias de marca más relevantes.</span><span class="de">Ich nutze Erkenntnisse aus der Konsumentenpsychologie und Verhaltenswissenschaft, um Bedürfnisse, Motivationen und Kaufbarrieren besser zu verstehen. Dieses Wissen hilft dabei, relevantere Markenbotschaften und Kundenerlebnisse zu entwickeln.</span></p>
+        <p class="srv-list-title"><span class="es">Qué podemos trabajar</span><span class="de">Mögliche Leistungen</span></p>
+        <ul class="srv-list es"><li>Motivaciones y necesidades del consumidor.</li><li>Barreras y factores de decisión.</li><li>Percepción de marca y producto.</li><li>Optimización de mensajes y comunicación.</li><li>Recomendaciones para la experiencia del cliente.</li></ul>
+        <ul class="srv-list de"><li>Konsumentenbedürfnisse und Kaufmotive.</li><li>Kaufbarrieren und Entscheidungsfaktoren.</li><li>Marken- und Produktwahrnehmung.</li><li>Optimierung von Botschaften und Kommunikation.</li><li>Empfehlungen zur Customer Experience.</li></ul>
+        <span class="srv-tag">Consumer Psychology</span>
       </div>
     </div>
+    <p class="services-note reveal"><span class="es"><strong>Importante:</strong> los servicios se pueden contratar individualmente o combinar. El alcance y los entregables se definen según las necesidades del proyecto.</span><span class="de"><strong>Wichtig:</strong> Die Leistungen können einzeln gebucht oder miteinander kombiniert werden. Umfang und Ergebnisse werden entsprechend den Anforderungen des Projekts festgelegt.</span></p>
   </section>
 
 
@@ -1351,28 +1495,32 @@
         <span class="sl-text"><span class="es">Mi proceso</span><span class="de">Mein Prozess</span></span>
       </div>
       <h2 class="process-title"><span class="es">Cómo trabajamos <em>juntos</em></span><span class="de">Wie wir <em>zusammenarbeiten</em></span></h2>
-      <p class="process-sub"><span class="es">Un proceso pensado para que te sientas acompañado/a, seguro/a y emocionado/a en cada etapa.</span><span class="de">Ein Prozess, der darauf ausgelegt ist, dass du dich in jeder Phase gut begleitet, sicher und begeistert fühlst.</span></p>
+      <p class="process-sub"><span class="es">Un proceso pensado para que te sientas acompañado/a y seguro/a. Cada fase tiene un objetivo definido y nos acerca a resultados concretos.</span><span class="de">Ein Prozess, der darauf ausgelegt ist, dass du dich gut begleitet und sicher fühlst. Jede Phase hat ein klares Ziel und bringt uns konkreten Ergebnissen näher.</span></p>
     </div>
     <div class="process-steps">
       <div class="process-step reveal">
         <div class="step-circle"><span class="step-num">01</span></div>
-        <h3 class="step-title"><span class="es">Escucha</span><span class="de">Zuhören</span></h3>
-        <p class="step-desc"><span class="es">Entiendo tu historia, visión y el alma de tu proyecto antes de cualquier estrategia.</span><span class="de">Ich verstehe deine Geschichte, Vision und die Seele deines Projekts, bevor ich irgendetwas strategisch angehe.</span></p>
+        <h3 class="step-title"><span class="es">Descubrimiento</span><span class="de">Analyse</span></h3>
+        <p class="step-desc"><span class="es">Comprendemos tu negocio, producto, objetivos, mercado y desafíos actuales.</span><span class="de">Wir lernen dein Unternehmen, dein Produkt, deine Ziele, deinen Markt und deine aktuellen Herausforderungen kennen.</span></p>
+        <p class="step-result"><span class="es"><strong>Resultado:</strong> una visión compartida del proyecto y sus prioridades.</span><span class="de"><strong>Ergebnis:</strong> ein gemeinsames Projektverständnis und klare Prioritäten.</span></p>
       </div>
       <div class="process-step reveal d1">
         <div class="step-circle"><span class="step-num">02</span></div>
         <h3 class="step-title"><span class="es">Estrategia</span><span class="de">Strategie</span></h3>
-        <p class="step-desc"><span class="es">Diseño el posicionamiento basándome en neuromarketing y comportamiento del consumidor.</span><span class="de">Ich entwerfe die Positionierung basierend auf Neuromarketing und Käuferpsychologie.</span></p>
+        <p class="step-desc"><span class="es">Analizamos el público objetivo, las necesidades del mercado y las oportunidades de diferenciación.</span><span class="de">Wir analysieren deine Zielgruppen, Marktbedürfnisse und Differenzierungsmöglichkeiten.</span></p>
+        <p class="step-result"><span class="es"><strong>Resultado:</strong> posicionamiento, propuesta de valor y mensajes clave.</span><span class="de"><strong>Ergebnis:</strong> Positionierung, Wertversprechen und Kernbotschaften.</span></p>
       </div>
       <div class="process-step reveal d2">
         <div class="step-circle"><span class="step-num">03</span></div>
-        <h3 class="step-title"><span class="es">Creación</span><span class="de">Gestaltung</span></h3>
-        <p class="step-desc"><span class="es">Construimos identidad, mensajes y materiales con precisión estética y estratégica.</span><span class="de">Wir bauen Identität, Botschaften und Materialien mit ästhetischer und strategischer Präzision.</span></p>
+        <h3 class="step-title"><span class="es">Desarrollo</span><span class="de">Entwicklung</span></h3>
+        <p class="step-desc"><span class="es">Convertimos la estrategia en herramientas de marca y comunicación coherentes con tus objetivos.</span><span class="de">Wir übersetzen die Strategie in passende Marken- und Kommunikationsbausteine.</span></p>
+        <p class="step-result"><span class="es"><strong>Resultado:</strong> conceptos, mensajes y materiales definidos según el alcance acordado.</span><span class="de"><strong>Ergebnis:</strong> Konzepte, Botschaften und Materialien im vereinbarten Projektumfang.</span></p>
       </div>
       <div class="process-step reveal d3">
         <div class="step-circle"><span class="step-num">04</span></div>
-        <h3 class="step-title"><span class="es">Lanzamiento</span><span class="de">Launch</span></h3>
-        <p class="step-desc"><span class="es">Ejecutamos el go-to-market y medimos el impacto para crecer con intención.</span><span class="de">Wir führen den Go-to-Market aus und messen die Wirkung, um mit Intention zu wachsen.</span></p>
+        <h3 class="step-title"><span class="es">Implementación</span><span class="de">Umsetzung</span></h3>
+        <p class="step-desc"><span class="es">Establecemos prioridades, acciones y criterios para evaluar el progreso.</span><span class="de">Wir definieren Prioritäten, Maßnahmen und Kriterien zur Erfolgskontrolle.</span></p>
+        <p class="step-result"><span class="es"><strong>Resultado:</strong> una hoja de ruta clara para llevar la estrategia a la práctica.</span><span class="de"><strong>Ergebnis:</strong> ein klarer Fahrplan für die Umsetzung der Strategie.</span></p>
       </div>
     </div>
   </section>
@@ -1394,8 +1542,9 @@
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="2" stroke="var(--navy)" stroke-width="0.9"/><path d="M2 6L8 10L14 6" stroke="var(--navy)" stroke-width="0.9" stroke-linecap="round"/></svg>
         <span class="sl-text"><span class="es">Contacto</span><span class="de">Kontakt</span></span>
       </div>
-      <h2 class="contact-title"><span class="es">¿Listo/a para<br>construir tu<br><em>marca?</em></span><span class="de">Bereit, deine<br><em>Marke</em><br>aufzubauen?</span></h2>
-      <p class="contact-desc"><span class="es">Cuéntame tu proyecto. Si hay conexión real entre tu visión y mi forma de trabajar, construimos algo hermoso, sólido y lleno de vida.</span><span class="de">Erzähl mir von deinem Projekt. Wenn es eine echte Verbindung zwischen deiner Vision und meiner Arbeitsweise gibt, bauen wir gemeinsam etwas Schönes und Solides auf.</span></p>
+      <h2 class="contact-title"><span class="es">¿Tienes un<br>proyecto en<br><em>mente?</em></span><span class="de">Bereit, deine<br><em>Marke</em><br>aufzubauen?</span></h2>
+      <p class="contact-sub es">Hablemos de lo que quieres construir.</p>
+      <p class="contact-desc"><span class="es">Cuéntame qué marca estás desarrollando, cuáles son tus objetivos y qué desafíos quieres resolver. Revisaremos tus necesidades y definiremos cómo puedo ayudarte, qué alcance tendría el proyecto y cuáles serían los siguientes pasos.</span><span class="de">Erzähl mir, woran du arbeitest, welche Ziele du verfolgst und welche Herausforderungen du lösen möchtest. Gemeinsam schauen wir uns deinen Bedarf an und klären, wie ich dich unterstützen kann, welchen Umfang das Projekt haben könnte und was die nächsten Schritte sind.</span></p>
       <div class="contact-info">
         <div class="c-item"><div class="c-icon">✉</div><span class="c-text">hola@mariasandoval.de</span></div>
         <div class="c-item"><div class="c-icon">📍</div><span class="c-text"><span class="es">Freiburg, Deutschland · Trabajo remoto global</span><span class="de">Freiburg, Deutschland · Remote weltweit</span></span></div>
@@ -1419,16 +1568,16 @@
             <option value="Estrategia de neuromarketing" id="opt-neuro"></option>
           </select>
         </div>
-        <div class="form-group"><label class="form-label"><span class="es">Cuéntame más</span><span class="de">Erzähl mir mehr</span></label><textarea class="form-textarea" name="message" placeholder="¿Qué quieres construir? / Was möchtest du aufbauen?"></textarea></div>
+        <div class="form-group"><label class="form-label"><span class="es">Cuéntame más</span><span class="de">Erzähl mir mehr</span></label><textarea class="form-textarea" id="msgField" name="message" placeholder="¿Qué estás desarrollando y qué te gustaría conseguir?"></textarea></div>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
         <input type="hidden" name="_subject" value="Nueva consulta desde mariasandoval.de" />
         <input type="hidden" name="language" id="formLang" value="es" />
-        <button class="form-btn" type="submit" id="formBtn"><span class="es">Enviar mensaje ↗</span><span class="de">Nachricht senden ↗</span></button>
+        <button class="form-btn" type="submit" id="formBtn"><span class="es">Enviar consulta ↗</span><span class="de">Anfrage senden ↗</span></button>
         <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         <div class="form-success" id="formSuccess" role="status" aria-live="polite">
           <div class="fs-check">✓</div>
-          <p class="fs-title"><span class="es">¡Gracias!</span><span class="de">Danke!</span></p>
-          <p class="fs-text"><span class="es">Tu mensaje llegó. Te respondo pronto.</span><span class="de">Deine Nachricht ist angekommen. Ich melde mich bald.</span></p>
+          <p class="fs-title"><span class="es">¡Gracias por contarme sobre tu proyecto!</span><span class="de">Vielen Dank für deine Projektanfrage!</span></p>
+          <p class="fs-text"><span class="es">He recibido tu mensaje y me pondré en contacto contigo pronto.</span><span class="de">Deine Nachricht ist angekommen. Ich melde mich bald bei dir.</span></p>
           <button type="button" class="fs-again" id="formAgain"><span class="es">Enviar otro mensaje</span><span class="de">Weitere Nachricht senden</span></button>
         </div>
       </form>
@@ -1445,8 +1594,8 @@
         <span class="footer-tagline"><span class="es">Estrategia que respira. Marcas que perduran.</span><span class="de">Strategie, die atmet. Marken, die bleiben.</span></span>
       </div>
       <div class="footer-nav">
-        <a href="#">LinkedIn</a><a href="#">Instagram</a>
-       <a href="#servicios" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Servicios</span><span class="de">Leistungen</span></a><a href="#contacto" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Contacto</span><span class="de">Kontakt</span></a>
+        <a href="#">LinkedIn</a>
+       <a href="#sobre-mi" onclick="document.getElementById('sobre-mi').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Sobre mí</span><span class="de">Über mich</span></a><a href="#servicios" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Servicios</span><span class="de">Leistungen</span></a><a href="#contacto" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Contacto</span><span class="de">Kontakt</span></a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1509,14 +1658,16 @@
           idea: 'Tengo una idea, aún no tengo marca',
           reposition: 'Tengo marca pero necesito reposicionarla',
           launch: 'Tengo producto listo para lanzar',
-          neuro: 'Busco estrategia de neuromarketing'
+          neuro: 'Busco estrategia de neuromarketing',
+          msg: '¿Qué estás desarrollando y qué te gustaría conseguir?'
         },
         de: {
           select: 'Option auswählen',
           idea: 'Ich habe eine Idee, aber noch keine Marke',
           reposition: 'Ich habe eine Marke, muss sie neu positionieren',
           launch: 'Ich habe ein fertiges Produkt zum Launch',
-          neuro: 'Ich suche eine Neuromarketing-Strategie'
+          neuro: 'Ich suche eine Neuromarketing-Strategie',
+          msg: 'Woran arbeitest du und was möchtest du erreichen?'
         }
       };
       const t = opts[lang];
@@ -1526,6 +1677,7 @@
       if(el('opt-reposition')) el('opt-reposition').textContent = t.reposition;
       if(el('opt-launch')) el('opt-launch').textContent = t.launch;
       if(el('opt-neuro')) el('opt-neuro').textContent = t.neuro;
+      if(el('msgField')) el('msgField').placeholder = t.msg;
     }
 
     function setLang(lang) {
@@ -1555,8 +1707,8 @@
       var btn = document.getElementById('formBtn');
       var status = document.getElementById('formStatus');
       var T = {
-        es: { ok: '¡Gracias! Tu mensaje llegó. Te escribo pronto.', err: 'No se pudo enviar. Inténtalo de nuevo o escríbeme a hola@mariasandoval.de.' },
-        de: { ok: 'Danke! Deine Nachricht ist angekommen. Ich melde mich bald.', err: 'Senden fehlgeschlagen. Bitte versuche es erneut oder schreibe an hola@mariasandoval.de.' }
+        es: { ok: '¡Gracias por contarme sobre tu proyecto! He recibido tu mensaje y me pondré en contacto contigo pronto.', err: 'No se pudo enviar. Inténtalo de nuevo o escríbeme a hola@mariasandoval.de.' },
+        de: { ok: 'Vielen Dank für deine Projektanfrage! Deine Nachricht ist angekommen. Ich melde mich bald bei dir.', err: 'Senden fehlgeschlagen. Bitte versuche es erneut oder schreibe an hola@mariasandoval.de.' }
       };
       function lang() { return document.body.classList.contains('lang-de') ? 'de' : 'es'; }
       var again = document.getElementById('formAgain');
