@@ -1,14 +1,25 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
- <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CJW00E3VM4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CJW00E3VM4');
-</script>
+  <!-- Google Analytics: wird erst nach Einwilligung geladen -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var GA_ID = 'G-CJW00E3VM4';
+    function loadAnalytics() {
+      if (window.gaLoaded) return;
+      window.gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', GA_ID);
+    }
+    try {
+      if (localStorage.getItem('ms-cookies') === 'accepted') loadAnalytics();
+    } catch (e) {}
+  </script>
   <meta charset="UTF-8" />
   <meta name="description" content="Maria Sandoval — Brand &amp; Product Marketing para startups y empresas en crecimiento. Estrategia de marca, posicionamiento y psicología del consumidor desde Freiburg. Markenstrategie, Produktmarketing und Konsumentenpsychologie für Start-ups und wachsende Unternehmen." />
   <meta name="keywords" content="brand &amp; product marketing, estrategia de marca, posicionamiento, propuesta de valor, go-to-market, psicología del consumidor, startups, empresas en crecimiento, Freiburg, Alemania, Markenstrategie, Produktmarketing, Positionierung, Konsumentenpsychologie, Start-ups" />
@@ -24,7 +35,13 @@
   <link rel="canonical" href="https://www.mariasandoval.de" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Maria Sandoval — Brand &amp; Product Marketing</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300; font-display: swap; src: url('fonts/dm-sans-latin-300-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dm-sans-latin-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/dm-sans-latin-500-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dm-serif-display-latin-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; font-display: swap; src: url('fonts/dm-serif-display-latin-400-italic.woff2') format('woff2'); }
+  </style>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1630,6 +1647,9 @@
       <div class="footer-nav">
         <a href="https://www.linkedin.com/in/mar%C3%ADa-hog-sandoval-649638164" target="_blank" rel="noopener noreferrer">LinkedIn</a>
        <a href="#sobre-mi" onclick="document.getElementById('sobre-mi').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Sobre mí</span><span class="de">Über mich</span></a><a href="#servicios" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Servicios</span><span class="de">Leistungen</span></a><a href="#contacto" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'});return false;"><span class="es">Contacto</span><span class="de">Kontakt</span></a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="#" onclick="openCookieSettings();return false;">Cookie-Einstellungen</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1759,6 +1779,73 @@
           .catch(function () { status.className = 'form-status err'; status.textContent = T[lang()].err; })
           .then(function () { btn.disabled = false; });
       });
+    })();
+  </script>
+
+  <!-- COOKIE-BANNER -->
+  <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie-Einwilligung" hidden>
+    <p>
+      Ich verwende Google Analytics, um die Nutzung dieser Website zu verstehen und sie zu verbessern.
+      Dabei werden Cookies gesetzt und Daten an Google übertragen. Das passiert nur, wenn du zustimmst.
+      Deine Entscheidung kannst du jederzeit unter „Cookie-Einstellungen“ im Footer ändern.
+      Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+    <div class="cb-buttons">
+      <button type="button" onclick="setCookieConsent('rejected')">Ablehnen</button>
+      <button type="button" onclick="setCookieConsent('accepted')">Akzeptieren</button>
+    </div>
+  </div>
+  <style>
+    #cookie-banner[hidden] { display: none !important; }
+    #cookie-banner {
+      position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 9990;
+      max-width: 720px; margin: 0 auto;
+      background: #1A1A2E; color: #FAFAFA;
+      padding: 20px 24px; border-radius: 14px;
+      box-shadow: 0 16px 48px rgba(26,35,126,0.35);
+      font-family: 'DM Sans', sans-serif; font-size: 0.85rem; line-height: 1.6;
+    }
+    #cookie-banner p { margin: 0 0 16px; }
+    #cookie-banner a { color: #FFD700; text-decoration: underline; }
+    #cookie-banner .cb-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+    #cookie-banner button {
+      flex: 1 1 140px; padding: 12px 20px; cursor: pointer;
+      background: #FAFAFA; color: #1A1A2E;
+      border: 2px solid #FAFAFA; border-radius: 8px;
+      font-family: inherit; font-size: 0.85rem; font-weight: 500;
+    }
+    #cookie-banner button:hover { background: #FFD700; border-color: #FFD700; }
+  </style>
+  <script>
+    (function () {
+      var banner = document.getElementById('cookie-banner');
+      function stored() { try { return localStorage.getItem('ms-cookies'); } catch (e) { return null; } }
+      function deleteGaCookies() {
+        var host = location.hostname, parts = host.split('.'), domains = [host, '.' + host];
+        if (parts.length > 2) domains.push('.' + parts.slice(-2).join('.'));
+        document.cookie.split(';').forEach(function (c) {
+          var name = c.split('=')[0].trim();
+          if (name.indexOf('_ga') === 0) {
+            domains.forEach(function (d) {
+              document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + d;
+            });
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+          }
+        });
+      }
+      window.setCookieConsent = function (value) {
+        var previous = stored();
+        try { localStorage.setItem('ms-cookies', value); } catch (e) {}
+        banner.hidden = true;
+        if (value === 'accepted') {
+          loadAnalytics();
+        } else if (previous === 'accepted') {
+          deleteGaCookies();
+          location.reload();
+        }
+      };
+      window.openCookieSettings = function () { banner.hidden = false; };
+      if (!stored() || location.hash === '#cookie-settings') banner.hidden = false;
     })();
   </script>
 </body>
